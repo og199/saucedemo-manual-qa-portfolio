@@ -1,1 +1,12 @@
-# saucedemo-manual-qa-portfolio
+# SauceDemo Manual QA & Functional Testing Portfolio
+
+Welcome to my Quality Assurance testing repository for **[Swag Labs (SauceDemo)](https://saucedemo.com)**. This project demonstrates structured manual test case design, positive and negative scenario coverage, exploratory testing, and defect reporting.
+
+## Skills & Concepts Demonstrated
+* **Test Case Design:** Structured functional and negative test cases covering authentication, cart state management, sorting, and checkout validation.
+* **Defect Reporting:** Reproducible bug reports categorized by severity and priority with clear expected vs. actual results.
+* **Cross-User Exploratory Testing:** Comparative testing across `standard_user`, `locked_out_user`, and `problem_user` accounts.
+
+## Repository Contents
+* **[`test-cases.md`](./test-cases.md)** — 10 end-to-end manual test cases with pass/fail execution status.
+* **[`bug-reports.md`](./bug-reports.md)** — Detailed defect reports (`BUG-001` & `BUG-002`) discovered during exploratory testing.
