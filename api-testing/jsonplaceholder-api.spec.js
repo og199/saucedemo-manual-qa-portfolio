@@ -6,7 +6,7 @@ const { test, expect } = require('@playwright/test');
 test.describe('JSONPlaceholder REST API Verification', () => {
   test('GET /users/1 returns 200 OK with valid user payload', async ({ request }) => {
     const startTime = Date.now();
-    const response = await request.get('https://typicode.com');
+    const response = await request.get(https://jsonplaceholder.typicode.com/users/1);
     const responseTime = Date.now() - startTime;
 
     // 1. Verify status code
@@ -22,7 +22,7 @@ test.describe('JSONPlaceholder REST API Verification', () => {
   });
 
   test('POST /posts creates a new resource and returns 201 Created', async ({ request }) => {
-    const response = await request.post('https://typicode.com', {
+    const response = await request.post('https://jsonplaceholder.typicode.com/posts', {
       data: {
         title: 'QA API Verification',
         body: 'Testing POST endpoint payload handling',
@@ -37,7 +37,7 @@ test.describe('JSONPlaceholder REST API Verification', () => {
   });
 
   test('GET /users/9999 returns 404 Not Found for non-existent user', async ({ request }) => {
-    const response = await request.get('https://typicode.com');
+    const response = await request.get('https://jsonplaceholder.typicode.com/user/9999');
     expect(response.status()).toBe(404);
   });
 });
