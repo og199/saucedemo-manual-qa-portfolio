@@ -6,7 +6,7 @@ const { test, expect } = require('@playwright/test');
 test.describe('JSONPlaceholder REST API Verification', () => {
   test('GET /users/1 returns 200 OK with valid user payload', async ({ request }) => {
     const startTime = Date.now();
-    const response = await request.get(https://jsonplaceholder.typicode.com/users/1);
+    const response = await request.get('https://jsonplaceholder.typicode.com/users/1');
     const responseTime = Date.now() - startTime;
 
     // 1. Verify status code
