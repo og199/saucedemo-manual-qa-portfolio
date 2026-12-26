@@ -11,3 +11,4 @@ Welcome to my Quality Assurance testing repository for **[Swag Labs (SauceDemo)]
 * **[`test-cases.md`](./test-cases.md)** — 10 end-to-end manual test cases with pass/fail execution status.
 * **[`bug-reports.md`](./bug-reports.md)** — Detailed defect reports (`BUG-001` & `BUG-002`) discovered during exploratory testing.
 * [`sql-queries/ecommerce-qa-verification.sql`](./sql-queries/ecommerce-qa-verification.sql) — Backend database integrity checks (`INNER JOIN`, orphaned record detection, duplicate & order total validation).
+* [`api-testing/jsonplaceholder-api.spec.js`](./api-testing/jsonplaceholder-api.spec.js) — Automated REST API test suite verifying `GET` (`200 OK`), `POST` (`201 Created`), negative `404` handling, latency (`< 1000ms`), and JSON payloads.
